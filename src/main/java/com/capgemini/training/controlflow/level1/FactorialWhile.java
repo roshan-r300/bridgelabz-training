@@ -3,14 +3,11 @@ import java.util.Scanner;
 public class FactorialWhile {
     public static void main(String[] args) {
         Scanner scan = new Scanner(System.in);
-
-        int number = scan.nextInt();
-
-        if (number >= 0 && number <= 20) {
+		int number = scan.nextInt();
+		if (number >= 0 && number <= 20) {
             long factorial = 1;
             int i = 1;
-
-            while (i <= number) {
+			while (i <= number) {
                 factorial = factorial * i;
                 i++;
             }
