@@ -1,3 +1,4 @@
+package com.capgemini.training.programmingelement.level1;
 class ProfitCalculation {
     public static void main(String args[]) {
         int costPrice = 129;

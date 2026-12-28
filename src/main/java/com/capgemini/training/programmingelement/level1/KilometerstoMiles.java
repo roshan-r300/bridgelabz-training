@@ -1,3 +1,4 @@
+package com.capgemini.training.programmingelement.level1;
 class DistanceConversion {
     public static void main(String args[]) {
         double km = 10.8;

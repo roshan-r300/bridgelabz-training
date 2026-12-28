@@ -1,3 +1,4 @@
+package com.capgemini.training.programmingelement.level1;
 import java.util.Scanner;
 
 class KilometerConversion {

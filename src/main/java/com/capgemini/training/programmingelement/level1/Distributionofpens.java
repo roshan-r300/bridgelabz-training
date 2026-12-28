@@ -1,3 +1,4 @@
+package com.capgemini.training.programmingelement.level1;
 class PenDistribution {
     public static void main(String args[]) {
         int pens = 14;

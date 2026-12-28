@@ -1,3 +1,4 @@
+package com.capgemini.training.programmingelement.level1;
 class EarthVolume {
     public static void main(String args[]) {
         double radius = 6378;

@@ -1,3 +1,4 @@
+package com.capgemini.training.controlflow.level2;
 import java.util.Scanner;
 
 public class YoungestTallestFriend {

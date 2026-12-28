@@ -1,3 +1,4 @@
+package com.capgemini.training.controlflow.level1;
 public class SpringSeason {
     public static void main(String[] args) {
 		int month = Integer.parseInt(args[0]);

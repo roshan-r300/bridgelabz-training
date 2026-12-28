@@ -1,3 +1,4 @@
+package com.capgemini.training.programmingelement.level1;
 class UniversityDiscount {
     public static void main(String args[]) {
         int fee = 125000;

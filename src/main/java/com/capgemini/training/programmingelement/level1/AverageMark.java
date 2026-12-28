@@ -1,3 +1,4 @@
+package com.capgemini.training.programmingelement.level1;
 class main{
 public static void main(String args[]){
 int Maths = 94;
