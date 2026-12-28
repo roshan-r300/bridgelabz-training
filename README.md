@@ -1,16 +1,17 @@
-# BridgeLabz Training
+Daily practice and assignments from the Capgemini training.
 
-Capgemini Java Training Assignments.
+## Branches
 
-### Branches
-- `main` – Documentation
-- `dev` – Maven project setup
-- `feature/core-programming` – Java programs
+- `main` : Overview and daily log
+- `dev` : Empty project skeleton
+- `feature/core-programming` : Topic-wise Java solutions
 
-### Topics Completed
-- Practice Problems
-- Programming Elements
-- Control Flow
+## Daily Log
 
-### Daily Log
-- 28/12/2026 – Repository restructuring and compilation fixes.
+| Date | Branch | Work done | Issues faced |
+|---|---|---|---|
+| 21-12-2026 | feature/core-programming | Practice Programs | None |
+| 22-12-2026 | feature/core-programming | Programming Elements – Level 1 & 2 | None |
+| 23-12-2026 | feature/core-programming | Control Flow – Level 1 & 2 | None |
+| 24-12-2026 | feature/core-programming | Control Flow – Level 3 | Difficulty with prime number logic |
+| 28-12-2026 | feature/core-programming | Repository restructuring | Package and class name mismatch |
